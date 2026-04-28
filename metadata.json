@@ -1,0 +1,6 @@
+{
+  "name": "GramCare AI",
+  "description": "Accessible healthcare agent for rural India with voice symptom input and AI triage.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

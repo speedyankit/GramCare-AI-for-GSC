@@ -1,0 +1,12 @@
+[
+  { "code": "A90", "name": "Dengue fever" },
+  { "code": "A09", "name": "Infectious gastroenteritis" },
+  { "code": "B54", "name": "Unspecified malaria" },
+  { "code": "A01.0", "name": "Typhoid fever" },
+  { "code": "J06.9", "name": "Acute upper respiratory infection, unspecified (Viral Fever)" },
+  { "code": "A15", "name": "Respiratory tuberculosis" },
+  { "code": "J45", "name": "Asthma" },
+  { "code": "I10", "name": "Essential (primary) hypertension" },
+  { "code": "E11", "name": "Type 2 diabetes mellitus" },
+  { "code": "R50.9", "name": "Fever, unspecified" }
+]
